@@ -1,0 +1,15 @@
+# Ignore database config and credentials
+config/db.php
+.env
+
+# Ignore uploaded media to keep repo clean
+uploads/images/*
+!uploads/images/.gitkeep
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
